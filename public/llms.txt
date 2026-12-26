@@ -1,0 +1,26 @@
+# XXXXL Size 2027
+
+> Free, privacy-first dual-mode body and plain shirt fit calculator comparing chest, waist, shoulder, and length specs across 60+ global 4XL/XXXXL brands.
+
+XXXXL Size 2027 is a free fit calculator and 2027 size guide. Shoppers can measure a body or a plain shirt, then compare chest, waist, shoulder, and length against regional 4XL/XXXXL brand specs. Measurements stay in the browser through localStorage. Brand figures are approximate reference specs.
+
+## Primary pages
+
+- [Interactive Fit Calculator & 2027 Size Guide](https://xxxxlsize2027.com/): Dual-mode body and plain shirt calculator, 2027 size guide, FAQs, and global 4XL brand comparison.
+- [US & North America 4XL hub](https://xxxxlsize2027.com/region/us): US 4XL/XXXXL regional measurements and brand list.
+- [UK & Europe 4XL hub](https://xxxxlsize2027.com/region/uk-eu): UK/EU 4XL/XXXXL regional measurements and brand list.
+- [South Asia 4XL hub](https://xxxxlsize2027.com/region/south-asia): Pakistan, India, and Bangladesh 4XL/XXXXL regional measurements and brand list.
+- [East Asia 4XL hub](https://xxxxlsize2027.com/region/east-asia): Japan, China, and South Korea 4XL/XXXXL regional measurements and brand list.
+- [Australia & New Zealand 4XL hub](https://xxxxlsize2027.com/region/anz): ANZ 4XL/XXXXL regional measurements and brand list.
+- [Middle East & North Africa 4XL hub](https://xxxxlsize2027.com/region/mena): MENA 4XL/XXXXL regional measurements and brand list.
+- [Latin America 4XL hub](https://xxxxlsize2027.com/region/latam): LATAM 4XL/XXXXL regional measurements and brand list.
+- [Measurement Methodology](https://xxxxlsize2027.com/about): How pit-to-pit, length, ease, shrinkage, and regional cuts are compared.
+
+## Quick Reference Facts (2027)
+
+- US 4XL flat-lay pit-to-pit: ~28–30 in (71–76 cm)
+- UK/EU 4XL flat-lay pit-to-pit: ~27–29 in (69–74 cm)
+- South Asia 4XL flat-lay pit-to-pit: ~26–28 in (66–71 cm)
+- East Asia 4XL flat-lay pit-to-pit: ~23.5–25.5 in (60–65 cm)
+- 4XL vs XXXXL: identical size label
+- Data policy: approximate reference specs stored locally in browser via localStorage.
