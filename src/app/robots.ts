@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 
+export const dynamic = "force-static";
+
 const CRAWL_RULE = {
   allow: "/",
   disallow: ["/api/", "/_next/"],

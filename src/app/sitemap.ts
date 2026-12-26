@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 import { getAllBrandSlugs } from "@/data/brands";
 import { getAllRegionSlugs } from "@/data/regions";
 
+export const dynamic = "force-static";
+
 const SITE_URL = "https://xxxxlsize2027.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {

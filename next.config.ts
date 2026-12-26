@@ -1,9 +1,11 @@
 import type { NextConfig } from "next";
 
+const isStaticExport = process.env.CF_STATIC_EXPORT === "1";
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  ...(isStaticExport
+    ? { output: "export" }
+    : { cacheComponents: true, partialPrefetching: true }),
   turbopack: {
     rules: {
       "*.css": {

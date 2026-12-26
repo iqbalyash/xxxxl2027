@@ -17,6 +17,11 @@
 /.next/
 /out/
 
+# cloudflare
+/.wrangler/
+.dev.vars
+src/proxy.ts.static-export
+
 # production
 /build
 
