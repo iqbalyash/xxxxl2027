@@ -14,9 +14,11 @@ const MAX_LEN_IN = 40;
 export function ShirtOverlay({
   overlayId,
   lockedBrandId,
+  headingAs = "h2",
 }: {
   overlayId: string;
   lockedBrandId?: string;
+  headingAs?: "h2" | "p";
 }) {
   const unit = useFitStore((state) => state.unit);
   const applyShrinkage = useFitStore((state) => state.applyShrinkage);
@@ -54,9 +56,15 @@ export function ShirtOverlay({
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
             Live shirt overlay
           </p>
-          <h2 className="mt-1 text-xl font-semibold text-white">
-            Baseline vs Selected Brand — 2027 Fit Overlay
-          </h2>
+          {headingAs === "h2" ? (
+            <h2 className="mt-1 text-xl font-semibold text-white">
+              Baseline vs Selected Brand — 2027 Fit Overlay
+            </h2>
+          ) : (
+            <p className="mt-1 text-xl font-semibold text-white">
+              Baseline vs Selected Brand — 2027 Fit Overlay
+            </p>
+          )}
         </div>
         {overlay ? (
           <p className="text-sm text-slate-300">

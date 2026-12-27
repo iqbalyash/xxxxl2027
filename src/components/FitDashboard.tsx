@@ -74,7 +74,9 @@ function DashboardShell({ hero }: { hero?: ReactNode }) {
                   </button>
                   {active ? (
                     <div className="w-full min-w-0 max-w-full pb-2">
-                      {item.id === 0 ? <MeasurementPanel section="measure" /> : null}
+                      {item.id === 0 ? (
+                        <MeasurementPanel section="measure" headingAs="p" />
+                      ) : null}
                       {item.id === 1 ? <MeasurementPanel section="prefs" /> : null}
                       {item.id === 2 ? <FitResultsPanel /> : null}
                     </div>
@@ -106,7 +108,7 @@ function DashboardShell({ hero }: { hero?: ReactNode }) {
           </div>
 
           <div className="mt-5">
-            <ShirtOverlay overlayId="shirt-overlay-mobile" />
+            <ShirtOverlay overlayId="shirt-overlay-mobile" headingAs="p" />
           </div>
         </div>
         <BrandMatrix />

@@ -28,8 +28,10 @@ const FABRIC_OPTIONS: FabricType[] = ["heavy_cotton", "blend", "athletic"];
 
 export function MeasurementPanel({
   section = "all",
+  headingAs = "h2",
 }: {
   section?: "all" | "measure" | "prefs";
+  headingAs?: "h2" | "p";
 }) {
   const mode = useFitStore((state) => state.mode);
   const fitPreference = useFitStore((state) => state.fitPreference);
@@ -52,9 +54,15 @@ export function MeasurementPanel({
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
               Dual-mode input
             </p>
-            <h2 className="mt-1 text-xl font-semibold text-white">
-              Capture a True 4XL Measurement (2027 Standard)
-            </h2>
+            {headingAs === "h2" ? (
+              <h2 className="mt-1 text-xl font-semibold text-white">
+                Capture a True 4XL Measurement (2027 Standard)
+              </h2>
+            ) : (
+              <p className="mt-1 text-xl font-semibold text-white">
+                Capture a True 4XL Measurement (2027 Standard)
+              </p>
+            )}
           </div>
 
           <div className="grid w-full min-w-0 max-w-full grid-cols-2 gap-2 rounded-2xl border border-line bg-canvas/50 p-1">

@@ -304,7 +304,7 @@ export function HomepageGuide() {
             standards.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            Standard 4XL Shirt Measurements in Inches and CM
+            Inches and Centimeters Reference Table
           </h4>
           <div className="mt-4 overflow-x-auto">
             <table className="min-w-[520px] border-collapse text-left text-sm">
@@ -364,7 +364,7 @@ export function HomepageGuide() {
             compare measurements in inches or centimeters.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            International 4XL Clothing Size Differences
+            Market-by-Market Fit Notes
           </h4>
           <div className="mt-4 overflow-x-auto">
             <table className="min-w-[720px] border-collapse text-left text-sm">
@@ -429,7 +429,7 @@ export function HomepageGuide() {
           </p>
 
           <h4 className="mt-5 text-base font-semibold text-white">
-            How to Measure a Shirt That Fits You
+            Shirt Flat-Lay Method
           </h4>
           <p className="mt-3 text-sm leading-7 text-slate-300">
             One of the easiest ways to determine your 4XL shirt size is to
@@ -441,7 +441,7 @@ export function HomepageGuide() {
             stretching the fabric.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            Step-by-Step Guide to Measuring a Shirt
+            Step-by-Step Shirt Measurements
           </h4>
           <p className="mt-3 text-sm leading-7 text-slate-300">
             Follow these steps to get accurate shirt measurements.
@@ -476,14 +476,14 @@ export function HomepageGuide() {
           </ul>
 
           <h4 className="mt-5 text-base font-semibold text-white">
-            How to Measure Your Body for 4XL Clothing
+            Body Tape Method
           </h4>
           <p className="mt-3 text-sm leading-7 text-slate-300">
             Another method is to measure your body directly using a flexible
             tailor&apos;s measuring tape. Stand relaxed and breathe normally.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            Body Chest, Waist, Shoulder, Length and Sleeve Measurements
+            Chest, Waist, Shoulder, Length, and Sleeve Points
           </h4>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-7 text-slate-300">
             <li>
@@ -534,7 +534,7 @@ export function HomepageGuide() {
             the size.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            4XL vs XXXXL: Are They the Same Size?
+            Label Spellings on Clothing Tags
           </h4>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-7 text-slate-300">
             <li>
@@ -560,7 +560,7 @@ export function HomepageGuide() {
 
         <section className="mt-8">
           <h3 className="text-xl font-semibold text-white">
-            Difference Between 4XL, 4XB and 4XT Sizes
+            Standard 4XL vs 4XB (Big) vs 4XT (Tall)
           </h3>
           <p className="mt-3 text-sm leading-7 text-slate-300">
             Standard 4XL balances width and length, 4XB adds waist room, and
@@ -575,7 +575,7 @@ export function HomepageGuide() {
             proportion, not the wrong size.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            What Is Standard 4XL Size?
+            Standard 4XL
           </h4>
           <p className="mt-3 text-sm leading-7 text-slate-300">
             Standard 4XL (XXXXL) provides additional room around the chest,
@@ -584,7 +584,7 @@ export function HomepageGuide() {
             significantly different body shape or extra garment length.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            What Is 4XB (4XL Big) Size?
+            4XB (4XL Big)
           </h4>
           <p className="mt-3 text-sm leading-7 text-slate-300">
             4XB generally refers to a bigger or fuller-body clothing cut. It
@@ -595,7 +595,7 @@ export function HomepageGuide() {
             belly.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            What Is 4XT (4XL Tall) Size?
+            4XT (4XL Tall)
           </h4>
           <p className="mt-3 text-sm leading-7 text-slate-300">
             4XT is the tall version of a 4XL garment. It keeps a similar chest
@@ -730,7 +730,7 @@ export function HomepageGuide() {
             measurements can help reduce sizing mistakes.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            4XL Online Shopping Fit Checklist
+            Fit Checklist Before You Order
           </h4>
           <p className="mt-3 text-sm leading-7 text-slate-300">
             Here are some practical tips to help you choose the correct size:
@@ -773,7 +773,7 @@ export function HomepageGuide() {
             appearance.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            Common Mistakes When Selecting 4XL Clothing
+            Label, Shoulder, Length, Fabric, and Shrinkage Errors
           </h4>
           <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-7 text-slate-300">
             <li>
@@ -826,7 +826,7 @@ export function HomepageGuide() {
             size charts.
           </p>
           <h4 className="mt-5 text-base font-semibold text-white">
-            Key Features of the XXXXL Size Calculator
+            What the Comparison Tool Checks
           </h4>
           <p className="mt-3 text-sm leading-7 text-slate-300">
             A 4XL size comparison calculator can help you:
@@ -869,7 +869,9 @@ export function HomepageGuide() {
           </p>
 
           <div className="mt-6">
-            <h3 className="text-xl font-semibold text-white">General FAQs</h3>
+            <h3 className="text-xl font-semibold text-white">
+              General Sizing FAQs
+            </h3>
             <p className="mt-3 text-sm leading-7 text-slate-300">
               US 4XL body chest typically falls between 58 and 62 inches, equal
               to about 28–30 inches flat-lay pit-to-pit.
@@ -879,7 +881,7 @@ export function HomepageGuide() {
 
           <div className="mt-8">
             <h3 className="text-xl font-semibold text-white">
-              FAQs About Measurement Tools
+              Measurement Tool FAQs
             </h3>
             <p className="mt-3 text-sm leading-7 text-slate-300">
               Switch IN and CM anytime; a 29-inch pit-to-pit equals about 73.7
