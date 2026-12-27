@@ -4,16 +4,22 @@ interface MeasureDiagramProps {
   mode: MeasureMode;
   field: MeasurementKey;
   active?: boolean;
+  className?: string;
 }
 
-export function MeasureDiagram({ mode, field, active = false }: MeasureDiagramProps) {
+export function MeasureDiagram({
+  mode,
+  field,
+  active = false,
+  className = "",
+}: MeasureDiagramProps) {
   const stroke = active ? "#10B981" : "#64748B";
   const accent = active ? "#34D399" : "#94A3B8";
 
   return (
     <svg
       viewBox="0 0 88 88"
-      className="h-16 w-16 shrink-0"
+      className={`h-12 w-12 shrink-0 sm:h-16 sm:w-16 ${className}`.trim()}
       aria-hidden="true"
     >
       <rect

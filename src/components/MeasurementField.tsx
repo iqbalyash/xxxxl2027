@@ -36,12 +36,17 @@ export function MeasurementField({
 
   return (
     <div
-      className={`rounded-2xl border p-3 transition ${
+      className={`w-full min-w-0 max-w-full rounded-2xl border p-3 transition sm:p-4 ${
         active ? "border-exact/70 bg-exact/5" : "border-line bg-canvas/40"
       }`}
     >
-      <div className="flex items-start gap-3">
-        <MeasureDiagram mode={mode} field={field} active={active} />
+      <div className="grid w-full min-w-0 max-w-full grid-cols-[auto_minmax(0,1fr)] items-start gap-x-2 gap-y-2 sm:gap-x-3">
+        <MeasureDiagram
+          mode={mode}
+          field={field}
+          active={active}
+          className="col-start-1 row-start-1"
+        />
         <NumericSliderInput
           id={inputId}
           label={copy.label}

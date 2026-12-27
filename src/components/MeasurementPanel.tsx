@@ -45,10 +45,10 @@ export function MeasurementPanel({
   const showPrefs = section === "all" || section === "prefs";
 
   return (
-    <section className="frost-card rounded-3xl p-4 sm:p-5">
+    <section className="frost-card w-full min-w-0 max-w-full overflow-x-hidden rounded-3xl p-3 sm:p-5">
       {showMeasure ? (
         <>
-          <div className="mb-4">
+          <div className="mb-4 w-full min-w-0 max-w-full">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
               Dual-mode input
             </p>
@@ -57,7 +57,7 @@ export function MeasurementPanel({
             </h2>
           </div>
 
-          <div className="grid grid-cols-2 gap-2 rounded-2xl border border-line bg-canvas/50 p-1">
+          <div className="grid w-full min-w-0 max-w-full grid-cols-2 gap-2 rounded-2xl border border-line bg-canvas/50 p-1">
             <ModeTab
               active={mode === "body"}
               title="Measure My Body"
@@ -71,7 +71,7 @@ export function MeasurementPanel({
             />
           </div>
 
-          <div className="mt-4 space-y-3">
+          <div className="mt-4 w-full min-w-0 max-w-full space-y-3">
             {FIELDS.map((field) => (
               <MeasurementField
                 key={field}
@@ -103,9 +103,9 @@ export function MeasurementPanel({
             </div>
           ) : null}
 
-          <div className={section === "all" ? "mt-5" : ""}>
+          <div className={`w-full min-w-0 max-w-full ${section === "all" ? "mt-5" : ""}`}>
             <p className="text-sm font-medium text-white">Fit preference</p>
-            <div className="mt-2 flex flex-wrap gap-2">
+            <div className="mt-2 flex w-full min-w-0 max-w-full flex-wrap gap-2">
               {FIT_OPTIONS.map((option) => {
                 const active = fitPreference === option;
                 return (
@@ -126,7 +126,7 @@ export function MeasurementPanel({
             </div>
           </div>
 
-          <div className="mt-5">
+          <div className="mt-5 w-full min-w-0 max-w-full">
             <label htmlFor={fabricId} className="text-sm font-medium text-white">
               Fabric type
             </label>
@@ -134,7 +134,7 @@ export function MeasurementPanel({
               id={fabricId}
               value={fabricType}
               onChange={(event) => setFabricType(event.target.value as FabricType)}
-              className="mt-2 w-full rounded-xl border border-line bg-card px-3 py-2.5 text-sm text-white outline-none focus:border-exact"
+              className="mt-2 w-full min-w-0 max-w-full rounded-xl border border-line bg-card px-3 py-2.5 text-sm text-white outline-none focus:border-exact"
             >
               {FABRIC_OPTIONS.map((option) => (
                 <option key={option} value={option}>
@@ -144,7 +144,7 @@ export function MeasurementPanel({
             </select>
           </div>
 
-          <label className="mt-5 flex items-start justify-between gap-4 rounded-2xl border border-line bg-canvas/40 px-4 py-3">
+          <label className="mt-5 flex w-full min-w-0 max-w-full items-start justify-between gap-4 rounded-2xl border border-line bg-canvas/40 px-3 py-3 sm:px-4">
             <span>
               <span className="block text-sm font-medium text-white">
                 Apply First-Wash Shrinkage
@@ -183,7 +183,7 @@ function ModeTab({
     <button
       type="button"
       onClick={onClick}
-      className={`rounded-xl px-3 py-3 text-left transition ${
+      className={`min-w-0 rounded-xl px-2 py-2.5 text-left transition sm:px-3 sm:py-3 ${
         active ? "bg-card text-white shadow-sm" : "text-slate-400 hover:text-white"
       }`}
     >

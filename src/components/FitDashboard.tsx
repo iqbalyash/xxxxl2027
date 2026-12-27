@@ -31,7 +31,7 @@ function DashboardShell({ hero }: { hero?: ReactNode }) {
     <div className="bg-canvas pb-24 text-white md:pb-0">
       <TopBar />
       {hero}
-      <main className="mx-auto max-w-[1440px] px-4 py-5 lg:px-6">
+      <main className="mx-auto w-full min-w-0 max-w-[1440px] overflow-x-hidden px-4 py-5 lg:px-6">
         <div className="hidden gap-5 lg:grid lg:grid-cols-[42%_58%]">
           <MeasurementPanel />
           <div className="space-y-5">
@@ -39,13 +39,13 @@ function DashboardShell({ hero }: { hero?: ReactNode }) {
             <FitResultsPanel />
           </div>
         </div>
-        <div className="lg:hidden">
-          <ol className="space-y-3">
+        <div className="w-full min-w-0 max-w-full lg:hidden">
+          <ol className="w-full min-w-0 max-w-full space-y-3">
             {STEPS.map((item) => {
               const active = step === item.id;
               const complete = step > item.id;
               return (
-                <li key={item.id} className="relative pl-9">
+                <li key={item.id} className="relative min-w-0 max-w-full pl-9">
                   <span
                     className={`absolute left-0 top-1 flex h-6 w-6 items-center justify-center rounded-full text-xs font-bold ${
                       active || complete
@@ -73,7 +73,7 @@ function DashboardShell({ hero }: { hero?: ReactNode }) {
                     <p className="text-xs text-slate-500">{item.detail}</p>
                   </button>
                   {active ? (
-                    <div className="pb-2">
+                    <div className="w-full min-w-0 max-w-full pb-2">
                       {item.id === 0 ? <MeasurementPanel section="measure" /> : null}
                       {item.id === 1 ? <MeasurementPanel section="prefs" /> : null}
                       {item.id === 2 ? <FitResultsPanel /> : null}

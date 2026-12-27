@@ -56,6 +56,9 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
     },
   },
+  verification: {
+    google: "MoU7eH9Li5uJ8aOsdG_PfdSQceAyA7FvXhTvKQRxLh0",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

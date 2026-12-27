@@ -63,19 +63,19 @@ export function NumericSliderInput({
   }
 
   return (
-    <div className="min-w-0 flex-1">
-      <div className="flex items-center justify-between gap-3">
-        <label htmlFor={id} className="text-sm font-medium text-white">
+    <>
+      <div className="col-start-2 flex w-full min-w-0 max-w-full flex-wrap items-center justify-between gap-2">
+        <label htmlFor={id} className="min-w-0 text-sm font-medium text-white">
           {label}
         </label>
-        <div className="flex items-center gap-2">
+        <div className="ml-auto flex shrink-0 items-center gap-1.5">
           <input
             id={id}
             type="text"
             inputMode="decimal"
             autoComplete="off"
             spellCheck={false}
-            className="fit-number w-20 rounded-lg border border-line bg-card px-2 py-1.5 text-right text-sm text-white outline-none focus:border-exact"
+            className="fit-number h-9 w-20 shrink-0 rounded-lg border border-line bg-card px-2.5 py-1.5 text-right text-sm tabular-nums text-white outline-none focus:border-exact sm:h-10 sm:w-24 sm:text-base"
             value={draft}
             onFocus={() => {
               setIsFocused(true);
@@ -110,16 +110,16 @@ export function NumericSliderInput({
               }
             }}
           />
-          <span className="w-7 text-xs uppercase text-slate-400">{unitLabel}</span>
+          <span className="w-6 shrink-0 text-xs uppercase text-slate-400">{unitLabel}</span>
         </div>
       </div>
-      <p className="mt-1 text-xs leading-5 text-slate-400">{hint}</p>
-      <p className="mt-1 text-[11px] font-medium uppercase tracking-wide text-exact/90">
+      <p className="col-start-2 text-xs leading-5 text-slate-400">{hint}</p>
+      <p className="col-start-2 text-[11px] font-medium uppercase tracking-wide text-exact/90">
         {diagramCaption}
       </p>
       <input
         type="range"
-        className="fit-slider mt-3"
+        className="fit-slider col-span-2 col-start-1 w-full sm:col-span-1 sm:col-start-2"
         min={sliderMin}
         max={sliderMax}
         step={1}
@@ -128,7 +128,7 @@ export function NumericSliderInput({
         onChange={(event) => onSliderChange(Number(event.target.value))}
         aria-label={`${label} slider`}
       />
-    </div>
+    </>
   );
 }
 
